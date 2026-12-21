@@ -1,0 +1,18 @@
+{
+  "paragraphs": 145,
+  "same_result": 79,
+  "worst_line_better": 54,
+  "very_loose_lines": {
+    "greedy": 17,
+    "optimal": 5
+  },
+  "worst_line_on_average": {
+    "greedy": 0.43,
+    "optimal": 0.304
+  },
+  "lines": {
+    "greedy": 914,
+    "optimal": 914
+  },
+  "characters_per_s": 110173
+}
